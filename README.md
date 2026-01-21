@@ -10,3 +10,8 @@ service based API (3.0)
 
 If you would like to make contributions to this area, please send an
 email to software@sdrplay.com
+
+Patched by Bas ON5HB to work well with Nova-SDR as Fifo-player:
+Usage:
+
+play_sdr -f 1024000 -s 2048000 -R 40 -l 1 -n 0 -x 16 - > $FIFO1 &
